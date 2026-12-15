@@ -613,7 +613,7 @@
           <div class="nav-actions">
             <nav class="top-links" aria-label="Primary links">
               <a class="active" href="index.html" aria-current="page" data-i18n="nav.home">Home</a>
-              <a href="mcc-2026.html">Cloud & MCC 2026</a>
+              <a href="#archive" data-i18n="archive">Arkivi</a>
               <a href="syllabus-mcc-2026.html" data-i18n="nav.syllabus">Syllabus</a>
               <a href="instructions-mcc-2026.html" data-i18n="nav.instructions">Instructions</a>
               <a href="https://github.com/arbenl/arbenl-mobile-assignments-2026-2027">GitHub</a>
@@ -627,18 +627,43 @@
 
         <div class="hero-grid">
           <div class="hero-copy">
-            <h1 data-i18n="hero.title">Lectures and student assignment catalogues.</h1>
-            <p data-i18n="hero.copy">This page presents my academic background, lectures held across the years, and the assignment catalogues students use to choose and reserve project topics.</p>
+            <h1>Programimi për pajisje mobile</h1>
+            <p data-i18n="current">Materialet, dorëzimet dhe rezultatet e mia</p>
           </div>
-          <aside class="status-panel" aria-label="Reservation workflow status">
-            <strong data-i18n="hero.policyTitle">Reservation policy</strong>
-            <p data-i18n="hero.policyCopy">Students choose the lecture/year that applies to them, then reserve exactly one available assignment topic through the official workflow.</p>
+          <aside class="status-panel">
+            <strong>Kolegji AAB · 2026/27</strong>
+            <p>Arben Lila</p>
           </aside>
         </div>
       </div>
     </header>
 
     <main class="content">
+      <div class="section-grid">
+        <section class="section" id="student"><h2 data-i18n="student">Studenti</h2>
+          <div class="link-list">
+            <a href="https://arbenl.github.io/lendet/2026-2027/mobile/"><span data-i18n="weeks">Ligjëratat dhe ushtrimet</span><span aria-hidden="true">→</span></a>
+            <a href="https://arbenl.github.io/lendet/2026-2027/mobile/dorezimet.html"><span data-i18n="work">Dorëzo detyrën</span><span aria-hidden="true">→</span></a>
+            <a href="https://aab-mobile-attendance.vercel.app/student"><span data-i18n="qr">Hyr me QR</span><span aria-hidden="true">→</span></a>
+            <a href="https://aab-mobile-attendance.vercel.app/progress"><span data-i18n="results">Rezultatet e mia</span><span aria-hidden="true">→</span></a>
+          </div>
+        </section>
+        <section class="section" id="staff"><h2 data-i18n="staff">Profesori</h2>
+          <div class="link-list">
+            <a href="https://aab-mobile-attendance.vercel.app/staff"><span data-i18n="panel">Paneli dhe QR</span><span aria-hidden="true">→</span></a>
+            <a href="https://aab-mobile-attendance.vercel.app/staff/piket"><span data-i18n="grades">Raporti i pikëve</span><span aria-hidden="true">→</span></a>
+            <a href="https://github.com/arbenl/arbenl-mobile-assignments-2026-2027/pulls"><span data-i18n="review">Shqyrto kërkesat</span><span aria-hidden="true">→</span></a>
+          </div>
+        </section>
+      </div>
+        <section class="section" id="archive"><h2 data-i18n="archive">Arkivi i lëndëve</h2>
+          <div class="link-list">
+            <a href="mcc-2026.html"><span data-i18n="cloud">Cloud & MCC · 2026</span><span aria-hidden="true">→</span></a>
+            <a href="mobile-2025.html"><span data-i18n="mobile">Mobile · 2025</span><span aria-hidden="true">→</span></a>
+            <a href="poc-solutions/topic-01-cloud-task-collaboration/"><span data-i18n="demo">Demo e projektit Cloud</span><span aria-hidden="true">→</span></a>
+          </div>
+        </section>
+
       <section class="profile-section" aria-label="About Arben Lila">
         <div>
           <p class="kicker" data-i18n="profile.kicker">About</p>
@@ -665,84 +690,6 @@
           </div>
         </div>
       </section>
-
-      <div class="toolbar">
-        <h2 data-i18n="assignments.title">Assignments by lecture and year</h2>
-        <div class="year-tabs" role="tablist" aria-label="Filter by year">
-          <button type="button" class="active" data-year-filter="all" data-i18n="filters.all">All years</button>
-          <button type="button" data-year-filter="2026">2026</button>
-          <button type="button" data-year-filter="2025">2025</button>
-        </div>
-      </div>
-
-      <section class="course-grid" aria-label="Available course catalogues">
-        <article class="course-card cloud" data-year="2026">
-          <div class="course-strip" aria-hidden="true"></div>
-          <div class="course-body">
-            <p class="kicker" data-i18n="cloud.kicker">2026 - Cloud Computing lecture</p>
-            <h3>Cloud Computing & Mobile Cloud Computing</h3>
-            <p data-i18n="cloud.copy">Cloud platforms, serverless APIs, databases, DevOps, security, and mobile-cloud applications.</p>
-            <div class="metrics" data-catalogue="cloud-2026">
-              <div class="metric"><strong data-total>60</strong><span data-i18n="metrics.topics">topics</span></div>
-              <div class="metric"><strong data-reserved>--</strong><span data-i18n="metrics.reserved">reserved</span></div>
-              <div class="metric"><strong data-available>--</strong><span data-i18n="metrics.available">available</span></div>
-            </div>
-          </div>
-          <div class="course-actions">
-            <a class="action primary" href="mcc-2026.html" data-i18n="actions.openVisual">Open visual catalogue</a>
-            <a class="action" href="syllabus-mcc-2026.html" data-i18n="actions.syllabus">Syllabus</a>
-            <a class="action" href="submissions-2026.html" data-i18n="actions.submissionsScores">Submissions & scores</a>
-            <a class="action" href="evaluations-2026.html" data-i18n="actions.evaluations">Evaluations</a>
-            <a class="action" href="CLOUD_TOPICS_2026.md" data-i18n="actions.source">Source file</a>
-            <a class="action" href="udhezime-mcc-2026.html" data-i18n="actions.instructionsSq">Udhëzime</a>
-          </div>
-        </article>
-
-        <article class="course-card mobile" data-year="2025">
-          <div class="course-strip" aria-hidden="true"></div>
-          <div class="course-body">
-            <p class="kicker" data-i18n="mobile.kicker">2025 - Mobile Programming lecture</p>
-            <h3>Mobile Programming</h3>
-            <p data-i18n="mobile.copy">Flutter, React Native, Kotlin, Supabase-backed apps, AI-assisted features, and mobile UX projects.</p>
-            <div class="metrics" data-catalogue="mobile-2025">
-              <div class="metric"><strong data-total>60</strong><span data-i18n="metrics.topics">topics</span></div>
-              <div class="metric"><strong data-reserved>--</strong><span data-i18n="metrics.reserved">reserved</span></div>
-              <div class="metric"><strong data-available>--</strong><span data-i18n="metrics.available">available</span></div>
-            </div>
-          </div>
-          <div class="course-actions">
-            <a class="action primary" href="TOPICS.md" data-i18n="actions.sourceTopics">Source topics</a>
-            <a class="action" href="README.md" data-i18n="actions.workflow">Claim workflow</a>
-          </div>
-        </article>
-      </section>
-
-      <div class="section-grid">
-        <section class="section">
-          <h2 data-i18n="workflow.title">Student workflow</h2>
-          <p data-i18n="workflow.copy">Choose a catalogue, reserve exactly one available topic, build the solution in your own repository, test it clearly, and submit repository/demo links when complete.</p>
-          <div class="link-list">
-            <a href="instructions-mcc-2026.html"><span data-i18n="workflow.linkEn">Reserve, build, test, submit</span> <span data-i18n="workflow.english">English</span></a>
-            <a href="udhezime-mcc-2026.html"><span data-i18n="workflow.linkSq">Rezervo, zhvillo, testo, dorezo</span> <span data-i18n="workflow.albanian">Shqip</span></a>
-            <a href="submissions-2026.html"><span data-i18n="workflow.submissions">Final solution submissions and scores</span> <span>2026</span></a>
-            <a href="evaluations-2026.html"><span data-i18n="workflow.evaluations">Public instructor evaluations</span> <span>2026</span></a>
-          </div>
-        </section>
-
-        <section class="section">
-          <h2 data-i18n="instructor.title">Instructor view</h2>
-          <p data-i18n="instructor.copy">Reservations, pending PRs, scores, and final submissions stay in the repository so the public site and GitHub history remain aligned.</p>
-          <div class="link-list">
-            <a href="https://github.com/arbenl/arbenl-mobile-assignments-2026-2027/pulls"><span data-i18n="instructor.review">Review open PRs</span> <span>GitHub</span></a>
-            <a href="submissions-2026.html"><span data-i18n="instructor.scoreboard">Public submissions and scores</span> <span>0-30</span></a>
-            <a href="evaluations-2026.html"><span data-i18n="instructor.evaluations">Public evaluation summaries</span> <span>Feedback</span></a>
-            <a href="CLOUD_TOPICS_2026.md"><span data-i18n="instructor.sourceScores">Source file and scores</span> <span>0-30</span></a>
-            <a href="README.md"><span data-i18n="instructor.docs">Repository guide</span> <span>Docs</span></a>
-          </div>
-        </section>
-      </div>
-
-      <p class="notice" data-i18n="notice.reserve">Students should reserve only through the active course page for their semester. If a reservation fails, GitHub comments on the PR with the exact correction steps in English and Albanian.</p>
 
       <div class="section-grid">
         <section class="section">
@@ -852,6 +799,21 @@
   <script>
     const translations = {
       en: {
+        current: "Course materials, submissions and my results",
+        student: "Student",
+        weeks: "Lectures and exercises",
+        work: "Submit work",
+        qr: "Class check-in",
+        results: "My results",
+        staff: "Instructor",
+        panel: "Dashboard and QR",
+        grades: "Gradebook",
+        review: "Review requests",
+        archive: "Course archive",
+        cloud: "Cloud & MCC · 2026",
+        mobile: "Mobile · 2025",
+        demo: "Cloud project demo",
+
         pageTitle: 'Arben Lila - Lectures and Student Assignments',
         'identity.subtitle': 'Program Manager @ KADC · PhD candidate · Lecturer at AAB',
         'nav.instructions': 'Instructions',
@@ -931,6 +893,21 @@
         'stats.file': 'file',
       },
       sq: {
+        current: "Materialet, dorëzimet dhe rezultatet e mia",
+        student: "Studenti",
+        weeks: "Ligjëratat dhe ushtrimet",
+        work: "Dorëzo detyrën",
+        qr: "Hyr me QR",
+        results: "Rezultatet e mia",
+        staff: "Profesori",
+        panel: "Paneli dhe QR",
+        grades: "Raporti i pikëve",
+        review: "Shqyrto kërkesat",
+        archive: "Arkivi i lëndëve",
+        cloud: "Cloud & MCC · 2026",
+        mobile: "Mobile · 2025",
+        demo: "Demo e projektit Cloud",
+
         pageTitle: 'Arben Lila - Ligjeratat dhe Detyrat e Studentëve',
         'identity.subtitle': 'Menaxher programi në KADC · Kandidat për PhD · Ligjërues në AAB',
         'nav.instructions': 'Udhëzime',
@@ -1011,7 +988,7 @@
       },
     };
 
-    let activeLanguage = localStorage.getItem('portal-language') || 'en';
+    let activeLanguage = localStorage.getItem('portal-language') || 'sq';
 
     function t(key) {
       return translations[activeLanguage][key] || translations.en[key] || key;
@@ -1040,50 +1017,7 @@
       button.addEventListener('click', () => applyLanguage(button.dataset.lang));
     });
 
-    const catalogues = {
-      'cloud-2026': 'CLOUD_TOPICS_2026.md',
-      'mobile-2025': 'TOPICS.md',
-    };
-
-    const topicPattern = /^\s*\d{1,2}\.\s+.+?\s[—-]\s\((Available|Taken by .+)\)/;
-
-    async function loadCatalogueStats(key, path) {
-      const host = document.querySelector(`[data-catalogue="${key}"]`);
-      if (!host) return;
-
-      try {
-        const response = await fetch(`${path}?ts=${Date.now()}`, { cache: 'no-store' });
-        if (!response.ok) throw new Error(`Unable to fetch ${path}`);
-        const text = await response.text();
-        const topics = text
-          .split(/\r?\n/)
-          .map((line) => line.trim())
-          .filter((line) => topicPattern.test(line));
-        const reserved = topics.filter((line) => /\(Taken by .+\)/.test(line)).length;
-        const total = topics.length || Number(host.querySelector('[data-total]').textContent) || 0;
-        host.querySelector('[data-total]').textContent = total;
-        host.querySelector('[data-reserved]').textContent = reserved;
-        host.querySelector('[data-available]').textContent = Math.max(total - reserved, 0);
-      } catch (error) {
-        host.querySelector('[data-reserved]').textContent = t('stats.view');
-        host.querySelector('[data-available]').textContent = t('stats.file');
-      }
-    }
-
     applyLanguage(activeLanguage);
-    Object.entries(catalogues).forEach(([key, path]) => loadCatalogueStats(key, path));
-
-    document.querySelectorAll('[data-year-filter]').forEach((button) => {
-      button.addEventListener('click', () => {
-        const filter = button.dataset.yearFilter;
-        document.querySelectorAll('[data-year-filter]').forEach((item) => {
-          item.classList.toggle('active', item === button);
-        });
-        document.querySelectorAll('[data-year]').forEach((card) => {
-          card.classList.toggle('hidden', filter !== 'all' && card.dataset.year !== filter);
-        });
-      });
-    });
   </script>
 </body>
 </html>
