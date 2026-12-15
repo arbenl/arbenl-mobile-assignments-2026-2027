@@ -1,5 +1,5 @@
 name: "Mobile 2026/2027 · Dorëzo detyrën (Javët 1–15)"
-description: "15 dorëzime javore; 10 ushtrime me pikë. Zgjidh javën dhe vendos linkun."
+description: "15 dorëzime javore; 10 ushtrime me pikë. Kontrollo javën dhe vendos linkun."
 title: "[MOBILE DORËZIM] "
 body:
   - type: markdown
@@ -11,26 +11,12 @@ body:
         **15 javë = 15 dorëzime.** Pikë laboratori (deri në 3 secila) marrin javët 2–6, 8–10, 12 dhe 14. Javët 1, 7, 11, 13 dhe 15 dorëzohen për feedback, pa pikë shtesë laboratori.
         Java 1: Exit Ticket + PRD. Java 2: java-02.md + skica.png/jpg. Javët 3–15: raporti java-NN.md pranë README dhe kodi Next.js (në rrënjë ose aplikacioni/). Hap faqen e javës për provat dhe modelin.
         Pa Student ID, email privat, fjalëkalime ose të dhëna reale udhëtarësh. Dorëzimi dhe dokumentet publike shihen nga të tjerët.
-  - type: dropdown
+  - type: input
     id: week
     attributes:
       label: Java
-      options:
-        - "Java 1"
-        - "Java 2"
-        - "Java 3"
-        - "Java 4"
-        - "Java 5"
-        - "Java 6"
-        - "Java 7"
-        - "Java 8"
-        - "Java 9"
-        - "Java 10"
-        - "Java 11"
-        - "Java 12"
-        - "Java 13"
-        - "Java 14"
-        - "Java 15"
+      description: "Kontrollo javën e plotësuar nga lidhja e lëndës. Nëse fusha është bosh, shkruaj Java dhe numrin nga 1 deri në 15, për shembull Java 4."
+      placeholder: "Java 4"
     validations:
       required: true
   - type: input
