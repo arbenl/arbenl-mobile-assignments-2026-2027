@@ -4,7 +4,7 @@ title: "[MJETET] "
 body:
   - type: markdown
     attributes:
-      value: "Plotëso fillimisht https://arbenl.github.io/materials/java-02/kontrolli-mjeteve.html dhe kopjo raportin këtu. Ky është vetëdeklarim pas provës, që profesori e verifikon në klasë. Mos ngarko fjalëkalime, token, Student ID ose të dhëna private. Nëse ke raport të mëparshëm, përditëso atë."
+      value: "Plotëso fillimisht https://arbenl.github.io/lendet/2026-2027/mobile/java-02/kontrolli-mjeteve.html dhe kopjo raportin këtu. Ky është vetëdeklarim pas provës, që profesori e verifikon në klasë. Mos ngarko fjalëkalime, token, Student ID ose të dhëna private. Nëse ke raport të mëparshëm, përditëso atë."
   - type: textarea
     id: report
     attributes:

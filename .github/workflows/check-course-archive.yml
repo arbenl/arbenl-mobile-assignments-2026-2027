@@ -1,0 +1,23 @@
+name: Weekly course archive check
+on:
+  schedule:
+    - cron: '37 6 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: published
+      - run: |
+          node scripts/check-course-archive.cjs
+          node scripts/render-public-pages.cjs published
+          test -z "$(git -C published status --porcelain)"
+          for route in index.html mcc-2026.html mobile-2025.html; do
+            curl -fsSL --retry 2 --max-time 30 "https://arbenl.github.io/${GITHUB_REPOSITORY#*/}/$route" | cmp - "published/$route"
+          done

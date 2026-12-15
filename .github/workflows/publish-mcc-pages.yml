@@ -16,7 +16,8 @@ on:
       - udhezime-mcc-2026.html
       - assets/**
       - poc-solutions/topic-01-cloud-task-collaboration/**
-      - scripts/export-pending-reservations.js
+      - scripts/render-public-pages.cjs
+      - TOPICS.md
   pull_request_target:
     types: [opened, synchronize, reopened, closed]
     branches: [ main ]
@@ -33,7 +34,8 @@ on:
       - udhezime-mcc-2026.html
       - assets/**
       - poc-solutions/topic-01-cloud-task-collaboration/**
-      - scripts/export-pending-reservations.js
+      - scripts/render-public-pages.cjs
+      - TOPICS.md
   workflow_dispatch:
 
 permissions:
@@ -67,20 +69,7 @@ jobs:
         run: |
           set -euo pipefail
 
-          cd main
-          node scripts/export-pending-reservations.js ../pages/pending-reservations-2026.json
-          cd ..
-
-          cp main/CLOUD_TOPICS_2026.md pages/CLOUD_TOPICS_2026.md
-          cp main/SUBMISSIONS_2026.md pages/SUBMISSIONS_2026.md
-          cp main/EVALUATIONS_2026.md pages/EVALUATIONS_2026.md
-          cp main/index.html pages/index.html
-          cp main/mcc-2026.html pages/mcc-2026.html
-          cp main/syllabus-mcc-2026.html pages/syllabus-mcc-2026.html
-          cp main/submissions-2026.html pages/submissions-2026.html
-          cp main/evaluations-2026.html pages/evaluations-2026.html
-          cp main/instructions-mcc-2026.html pages/instructions-mcc-2026.html
-          cp main/udhezime-mcc-2026.html pages/udhezime-mcc-2026.html
+          node main/scripts/render-public-pages.cjs pages
 
           mkdir -p pages/assets
           rsync -a --delete main/assets/ pages/assets/
@@ -102,7 +91,7 @@ jobs:
           git rm -f --ignore-unmatch .env
 
           git add \
-            .nojekyll \
+            README.md TOPICS.md mobile-2025.html student-tracker.html .nojekyll \
             CLOUD_TOPICS_2026.md \
             SUBMISSIONS_2026.md \
             EVALUATIONS_2026.md \
